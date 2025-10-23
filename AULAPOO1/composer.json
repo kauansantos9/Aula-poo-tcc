@@ -1,0 +1,17 @@
+{
+    "name": "admin/aulapoo",
+    "description": "Aula de POO dia 16/10",
+    "type": "project",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Admin\\Aulapoo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Marselo"
+        }
+    ],
+    "require": {}
+}
